@@ -1,0 +1,17 @@
+{
+  "fps": 30,
+  "bpm": 126.7,
+  "first_beat": 0.335,
+  "audio": "assets/audio/song.mpeg",
+  "format": "landscape",
+  "formats": {
+    "landscape": {"width": 1920, "height": 1080, "lens_scale": 1.0},
+    "vertical":  {"width": 1080, "height": 1920, "lens_scale": 1.25}
+  },
+  "samples": 12,
+  "skins": {
+    "hero_a": {"file": "assets/skins/character1.png", "slim_arms": false, "face_rig": true},
+    "hero_b": {"file": "assets/skins/character2.png", "slim_arms": true,  "face_rig": true}
+  },
+  "captions": "captions/captions.ass"
+}

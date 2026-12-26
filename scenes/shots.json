@@ -1,0 +1,143 @@
+{
+ "last": 1801,
+ "shots": [
+  {
+   "name": "01 Galleon at sunset",
+   "first": 1,
+   "last": 95,
+   "cut": "cut"
+  },
+  {
+   "name": "02 Walking the dock",
+   "first": 96,
+   "last": 209,
+   "cut": "cut"
+  },
+  {
+   "name": "03 She waves",
+   "first": 210,
+   "last": 266,
+   "cut": "cut"
+  },
+  {
+   "name": "04 He points the way",
+   "first": 267,
+   "last": 308,
+   "cut": "cut"
+  },
+  {
+   "name": "05 Into the cave",
+   "first": 309,
+   "last": 365,
+   "cut": "whip"
+  },
+  {
+   "name": "06 A glow ahead",
+   "first": 366,
+   "last": 422,
+   "cut": "cut"
+  },
+  {
+   "name": "07 The chest opens",
+   "first": 423,
+   "last": 479,
+   "cut": "cut"
+  },
+  {
+   "name": "08 Treasure!",
+   "first": 480,
+   "last": 536,
+   "cut": "cut"
+  },
+  {
+   "name": "09 Lantern lake",
+   "first": 537,
+   "last": 649,
+   "cut": "ripple"
+  },
+  {
+   "name": "10 Over his shoulder",
+   "first": 650,
+   "last": 706,
+   "cut": "cut"
+  },
+  {
+   "name": "11 Crescent moon",
+   "first": 707,
+   "last": 763,
+   "cut": "cut"
+  },
+  {
+   "name": "12 Circling on deck",
+   "first": 764,
+   "last": 848,
+   "cut": "whip"
+  },
+  {
+   "name": "13 Deck dance",
+   "first": 849,
+   "last": 976,
+   "cut": "flash"
+  },
+  {
+   "name": "14 Laughing together",
+   "first": 977,
+   "last": 1005,
+   "cut": "cut"
+  },
+  {
+   "name": "15 Racing through blossom",
+   "first": 1006,
+   "last": 1118,
+   "cut": "flash"
+  },
+  {
+   "name": "16 To the village",
+   "first": 1119,
+   "last": 1232,
+   "cut": "whip"
+  },
+  {
+   "name": "17 A bunch of flowers",
+   "first": 1233,
+   "last": 1289,
+   "cut": "cut"
+  },
+  {
+   "name": "18 Her smile",
+   "first": 1290,
+   "last": 1345,
+   "cut": "cut"
+  },
+  {
+   "name": "19 Village dance",
+   "first": 1346,
+   "last": 1459,
+   "cut": "flash"
+  },
+  {
+   "name": "20 His moves",
+   "first": 1460,
+   "last": 1516,
+   "cut": "cut"
+  },
+  {
+   "name": "21 Her moves",
+   "first": 1517,
+   "last": 1559,
+   "cut": "cut"
+  },
+  {
+   "name": "22 Sunset on the hill",
+   "first": 1560,
+   "last": 1672,
+   "cut": "ripple"
+  },
+  {
+   "name": "23 Fireworks finale",
+   "first": 1673,
+   "last": 1801,
+   "cut": "flash"
+  }
+ ]
+}

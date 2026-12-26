@@ -1,0 +1,11 @@
+# Large files that the scripts make again
+renders/
+tools/
+*.blend1
+__pycache__/
+
+# Other people's work: supply your own copies (see README)
+assets/audio/*
+!assets/audio/README.md
+assets/reference/*
+!assets/reference/README.md

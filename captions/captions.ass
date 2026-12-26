@@ -1,0 +1,83 @@
+[Script Info]
+Title: Block-world music video captions
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+; One line per word. Edit the Start and End times or the text, save, then run: python scripts/finish_frames.py
+; Style sets the colour: Cream, Pink or Gold. Words that overlap or touch in time stay separate.
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cream,Consolas,120,&H00D7F1FF,&H000000FF,&H00182238,&H80000000,-1,0,0,0,100,100,4,0,1,6,5,8,60,60,70,1
+Style: Pink,Consolas,120,&H00C3A4FF,&H000000FF,&H00301838,&H80000000,-1,0,0,0,100,100,4,0,1,6,5,8,60,60,70,1
+Style: Gold,Consolas,120,&H004FC6FF,&H000000FF,&H00102A4A,&H80000000,-1,0,0,0,100,100,4,0,1,6,5,8,60,60,70,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+; Words from 0:33 on were transcribed by Whisper. CHECK marks words it was unsure of; the mark is not shown in the film.
+Dialogue: 0,0:00:00.06,0:00:01.05,Pink,,0,0,0,,BONITA
+Dialogue: 0,0:00:01.08,0:00:02.80,Gold,,0,0,0,,GASOLINA
+Dialogue: 0,0:00:02.85,0:00:03.60,Cream,,0,0,0,,SAARANGI
+Dialogue: 0,0:00:03.65,0:00:04.40,Cream,,0,0,0,,NARAMBAA
+Dialogue: 0,0:00:04.44,0:00:04.82,Cream,,0,0,0,,NAAN
+Dialogue: 0,0:00:04.86,0:00:05.48,Cream,,0,0,0,,YENGI
+Dialogue: 0,0:00:05.52,0:00:06.70,Gold,,0,0,0,,KIDANTHEN
+Dialogue: 0,0:00:06.95,0:00:07.40,Cream,,0,0,0,,ENNA
+Dialogue: 0,0:00:07.43,0:00:08.18,Pink,,0,0,0,,URASA
+Dialogue: 0,0:00:08.22,0:00:08.80,Cream,,0,0,0,,ENNA
+Dialogue: 0,0:00:08.84,0:00:10.20,Gold,,0,0,0,,MARANTHEN
+Dialogue: 0,0:00:10.27,0:00:11.03,Gold,,0,0,0,,BEERANGI
+Dialogue: 0,0:00:11.07,0:00:11.90,Gold,,0,0,0,,KUZHALIL
+Dialogue: 0,0:00:11.94,0:00:12.35,Cream,,0,0,0,,NAAN
+Dialogue: 0,0:00:12.39,0:00:12.60,Cream,,0,0,0,,THOONGI
+Dialogue: 0,0:00:12.64,0:00:14.00,Cream,,0,0,0,,KIDANTHEN
+Dialogue: 0,0:00:14.06,0:00:14.82,Pink,,0,0,0,,KAADHALA
+Dialogue: 0,0:00:14.86,0:00:15.76,Cream,,0,0,0,,KODUTHA
+Dialogue: 0,0:00:15.80,0:00:16.39,Gold,,0,0,0,,VAANIL
+Dialogue: 0,0:00:16.43,0:00:17.76,Gold,,0,0,0,,PARANTHEN
+Dialogue: 0,0:00:17.84,0:00:18.61,Cream,,0,0,0,,OH VILAA
+Dialogue: 0,0:00:18.65,0:00:19.55,Cream,,0,0,0,,SOLLAA
+Dialogue: 0,0:00:19.59,0:00:19.87,Cream,,0,0,0,,EDHIL
+Dialogue: 0,0:00:19.91,0:00:20.50,Cream,,0,0,0,,ENNA
+Dialogue: 0,0:00:20.54,0:00:21.44,Pink,,0,0,0,,SAAICHA
+Dialogue: 0,0:00:21.50,0:00:22.07,Cream,,0,0,0,,KALLAA
+Dialogue: 0,0:00:22.11,0:00:23.30,Cream,,0,0,0,,KALLAA
+Dialogue: 0,0:00:23.38,0:00:23.66,Cream,,0,0,0,,MANASIL
+Dialogue: 0,0:00:23.70,0:00:24.20,Gold,,0,0,0,,THEE
+Dialogue: 0,0:00:24.24,0:00:25.22,Cream,,0,0,0,,PAAYCHA
+Dialogue: 0,0:00:25.29,0:00:26.19,Cream,,0,0,0,,YAARUM
+Dialogue: 0,0:00:26.23,0:00:26.82,Cream,,0,0,0,,ENNA
+Dialogue: 0,0:00:26.86,0:00:27.26,Cream,,0,0,0,,IDHU
+Dialogue: 0,0:00:27.30,0:00:28.06,Cream,,0,0,0,,MUNNA
+Dialogue: 0,0:00:28.12,0:00:28.40,Cream,,0,0,0,,KOLLAI
+Dialogue: 0,0:00:28.44,0:00:28.86,Pink,,0,0,0,,ADICHA
+Dialogue: 0,0:00:28.90,0:00:32.40,Gold,,0,0,0,,THILLAIYE
+Dialogue: 0,0:00:32.54,0:00:33.18,Cream,,0,0,0,,MONA
+Dialogue: 0,0:00:33.22,0:00:34.14,Pink,,0,0,0,,MONA
+Dialogue: 0,0:00:34.18,0:00:35.09,Cream,,0,0,0,,MONA
+Dialogue: 0,0:00:35.13,0:00:36.00,Pink,,0,0,0,,MONA
+Dialogue: 0,0:00:36.04,0:00:36.92,Cream,,0,0,0,,MONA
+Dialogue: 0,0:00:36.96,0:00:37.87,Pink,,0,0,0,,MONA
+Dialogue: 0,0:00:37.91,0:00:38.79,Cream,,0,0,0,,MONA
+Dialogue: 0,0:00:38.83,0:00:40.28,Gold,,0,0,0,,GASOLINA
+Dialogue: 0,0:00:40.34,0:00:40.93,Cream,,0,0,0,,ADI
+Dialogue: 0,0:00:40.97,0:00:41.84,Pink,,0,0,0,,MONA
+Dialogue: 0,0:00:41.88,0:00:42.29,Cream,,0,0,0,,MY
+Dialogue: 0,0:00:42.33,0:00:42.84,Cream,,0,0,0,,DEAR
+Dialogue: 0,0:00:42.88,0:00:43.93,Gold,,0,0,0,,GASOLINA
+Dialogue: 0,0:00:43.97,0:00:44.60,Cream,,0,0,0,,NENJU
+Dialogue: 0,0:00:44.64,0:00:45.39,Cream,,0,0,0,,THAANA
+Dialogue: 0,0:00:45.43,0:00:46.44,Pink,CHECK,0,0,0,,KUTHIKITHADI
+Dialogue: 0,0:00:46.48,0:00:47.68,Gold,CHECK,0,0,0,,TRAMBORINA
+Dialogue: 0,0:00:47.72,0:00:48.48,Cream,CHECK,0,0,0,,AMBADICHU
+Dialogue: 0,0:00:48.52,0:00:48.92,Cream,,0,0,0,,MEEN
+Dialogue: 0,0:00:48.96,0:00:49.38,Pink,CHECK,0,0,0,,VIDICHEN
+Dialogue: 0,0:00:49.42,0:00:50.42,Cream,CHECK,0,0,0,,AMBADICHU
+Dialogue: 0,0:00:50.46,0:00:50.66,Cream,,0,0,0,,MAAN
+Dialogue: 0,0:00:50.70,0:00:51.54,Pink,CHECK,0,0,0,,VIDICHEN
+Dialogue: 0,0:00:51.58,0:00:52.14,Cream,,0,0,0,,ENNODA
+Dialogue: 0,0:00:52.18,0:00:53.14,Cream,,0,0,0,,KANNODA
+Dialogue: 0,0:00:53.18,0:00:54.04,Gold,,0,0,0,,AMBAALA
+Dialogue: 0,0:00:54.08,0:00:54.56,Cream,,0,0,0,,THENE
+Dialogue: 0,0:00:54.60,0:00:55.08,Cream,CHECK,0,0,0,,UNNA
+Dialogue: 0,0:00:55.12,0:00:56.25,Pink,,0,0,0,,KUDICHE
